@@ -6,6 +6,8 @@ An MCP server for nearby place searches with IP-based location detection.
 ![GitHub Last Commit](https://img.shields.io/github/last-commit/kukapay/nearby-search-mcp) 
 ![Python Version](https://img.shields.io/badge/python-3.10%2B-blue)
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/kukapay/nearby-search-mcp)](https://archestra.ai/mcp-catalog/kukapay__nearby-search-mcp)
+
 ## Features
 
 - **IP-based Location Detection**: Uses ipapi.co to determine your current location
